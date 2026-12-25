@@ -7,6 +7,11 @@
 |---|---|---|
 | 1 | Grayscale Image Conversion and Analysis | [Open](practical1_SaptashyaPahari.ipynb) |
 | 2 | RGB Channel Extraction and Visualization | [Open](practical2_SaptashyaPahari.ipynb) |
+| 3 | Image Negative and Binary Thresholding | [Open](practical3_SaptashyaPahari.ipynb) |
+| 4 | Geometric Image Transformations | [Open](practical4_SaptashyaPahari.ipynb) |
+| 5 | Fourier Transform and Magnitude Spectrum | [Open](practical5_SaptashyaPahari.ipynb) |
+| 6 | Image Reconstruction Using Inverse Fourier Transform | [Open](practical6_SaptashyaPahari.ipynb) |
+| 7 | Frequency-Domain Filtering | [Open](practical7_SaptashyaPahari.ipynb) |
 
 **Tools:** Python, OpenCV, NumPy, pandas, Matplotlib, Google Colab
 
